@@ -1,6 +1,6 @@
 # Bundle CRC — SPT 4.1.6
 
-**[Скачать ZIP / Download](https://github.com/cortezi4/Bundle-CRC-SPT-4.1.6/releases/latest/download/Bundle-CRC-SPT-4.1.6.zip)**
+**[Скачать ZIP / Download](https://github.com/cortezi4/Bundle-CRC-SPT-4.1.6/releases/download/v0.1.0/Bundle-CRC-SPT-4.1.6.zip)**
 
 Экспериментальное ускорение серверного расчёта CRC бандлов для **SPT 4.1.6 / EFT 0.16.9.5.40743**. Только **Windows x64**, процессор с **PCLMULQDQ и SSE4.1**. Мод проверяет поддержку при загрузке.
 
